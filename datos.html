@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM vs BOM</title>
+
+    <!-- Conectamos el CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Cuadro comparativo: DOM vs BOM</h1>
+
+    <table>
+    <tr>
+        <th>CONCEPTO</th>
+        <th>DOM</th>
+        <th>BOM</th>
+    </tr>
+
+    <tr>
+        <td>Definicion</td>
+        <td>Permite a JavaScript modificar el HTML de una pagina.</td>
+        <td>Permite a JavaScript interactuar con el navegador.</td>
+    </tr>
+
+    <tr>
+        <td>Que controla?</td>
+        <td>Controla el contenido y la estructura de la pagina web.</td>
+        <td>Controla funciones propias del navegador.</td>
+    </tr>
+
+    <tr>
+        <td>Con que trabaja?</td>
+        <td>Trabaja directamente con etiquetas HTML.</td>
+        <td>Trabaja con ventanas, pestañas y navegacion.</td>
+    </tr>
+
+    <tr>
+        <td>Objeto principal</td>
+        <td>document</td>
+        <td>window</td>
+    </tr>
+
+    <tr>
+        <td>Que permite hacer?</td>
+        <td>Crear, eliminar y modificar elementos HTML.</td>
+        <td>Abrir, cerrar o redimensionar ventanas.</td>
+    </tr>
+
+    <tr>
+        <td>Uso comun</td>
+        <td>Cambiar textos, imagenes y botones.</td>
+        <td>Manejar alertas, confirmaciones y redirecciones.</td>
+    </tr>
+
+    <tr>
+        <td>Ejemplo 1</td>
+        <td>document.createElement("p")</td>
+        <td>alert("Hola")</td>
+    </tr>
+
+    <tr>
+        <td>Ejemplo 2</td>
+        <td>document.getElementById("titulo")</td>
+        <td>window.location.href</td>
+    </tr>
+
+    <tr>
+        <td>Diferencia clave</td>
+        <td>Modifica elementos visibles de la pagina.</td>
+        <td>No modifica directamente el contenido HTML.</td>
+    </tr>
+
+    <tr>
+        <td>Entorno</td>
+        <td>Se ejecuta sobre el documento HTML.</td>
+        <td>Se ejecuta sobre el entorno del navegador.</td>
+    </tr>
+</table>
+
+
+    <h2>Ciudades</h2>
+
+    <button id="btnMostrar">Mostrar ciudades</button>
+
+    <ul id="listaCiudades"></ul>
+
+    <!-- Conectamos JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

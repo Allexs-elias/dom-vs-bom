@@ -1,0 +1,60 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    padding: 20px;
+}
+
+/* Títulos */
+h1, h2 {
+    color: #1f3a5f;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: white;
+}
+
+/* Primera columna en negritas */
+table td:first-child {
+    font-weight: bold;
+}
+
+/* Celdas */
+th, td {
+    border: 1px solid #9fb3c8;
+    padding: 10px;
+}
+
+/* Encabezados */
+th {
+    background-color: #dbe6f2;
+}
+
+/* Botón */
+button {
+    padding: 10px 15px;
+    background-color: #2f5d8a;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #244a6d;
+}
+
+/* Lista */
+ul {
+    margin-top: 15px;
+}
+
+li {
+    background-color: white;
+    margin-bottom: 5px;
+    padding: 8px;
+    border: 1px solid #9fb3c8;
+}
